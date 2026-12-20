@@ -1,0 +1,20 @@
+{"id": "cl-1", "category": "customer_lookup", "prompt": "Look up customer C1001 for me.", "expected_tool": "customer_lookup", "expected_args": {"customer_id": "C1001"}}
+{"id": "cl-2", "category": "customer_lookup", "prompt": "What plan is customer C1003 on?", "expected_tool": "customer_lookup", "expected_args": {"customer_id": "C1003"}}
+{"id": "cl-3", "category": "customer_lookup", "prompt": "Pull up the profile for C1002.", "expected_tool": "customer_lookup", "expected_args": {"customer_id": "C1002"}}
+{"id": "cl-4", "category": "customer_lookup", "prompt": "I need the email address on file for customer C1004.", "expected_tool": "customer_lookup", "expected_args": {"customer_id": "C1004"}}
+{"id": "ot-1", "category": "order_tracking", "prompt": "Where is order O10001?", "expected_tool": "order_tracking", "expected_args": {"order_id": "O10001"}}
+{"id": "ot-2", "category": "order_tracking", "prompt": "Has order O10003 been delivered yet?", "expected_tool": "order_tracking", "expected_args": {"order_id": "O10003"}}
+{"id": "ot-3", "category": "order_tracking", "prompt": "Check the status of O10002 please.", "expected_tool": "order_tracking", "expected_args": {"order_id": "O10002"}}
+{"id": "ot-4", "category": "order_tracking", "prompt": "Customer C1004 is asking about order O10004, what is its status?", "expected_tool": "order_tracking", "expected_args": {"order_id": "O10004"}}
+{"id": "ca-1", "category": "calculator", "prompt": "Invoice total for 3 items at $20 each with 10% tax?", "expected_tool": "calculator", "expected_args": {"items": [{"price": 20.0, "qty": 3}], "tax_rate": 0.1}}
+{"id": "ca-2", "category": "calculator", "prompt": "What is the total for 2 units at $49.99 with 8% tax?", "expected_tool": "calculator", "expected_args": {"items": [{"price": 49.99, "qty": 2}], "tax_rate": 0.08}}
+{"id": "ca-3", "category": "calculator", "prompt": "Calculate the invoice for 10 items at $5 each, no tax.", "expected_tool": "calculator", "expected_args": {"items": [{"price": 5.0, "qty": 10}], "tax_rate": 0.0}}
+{"id": "ca-4", "category": "calculator", "prompt": "Total for 1 item at $120 with 7.5% tax?", "expected_tool": "calculator", "expected_args": {"items": [{"price": 120.0, "qty": 1}], "tax_rate": 0.075}}
+{"id": "ks-1", "category": "knowledge_search", "prompt": "What is our refund policy?", "expected_tool": "knowledge_search", "expected_args": {}}
+{"id": "ks-2", "category": "knowledge_search", "prompt": "How long does express shipping take?", "expected_tool": "knowledge_search", "expected_args": {}}
+{"id": "ks-3", "category": "knowledge_search", "prompt": "How do customers reset their password?", "expected_tool": "knowledge_search", "expected_args": {}}
+{"id": "ks-4", "category": "knowledge_search", "prompt": "What are the support hours?", "expected_tool": "knowledge_search", "expected_args": {}}
+{"id": "tc-1", "category": "ticket_creation", "prompt": "Create a high priority ticket for customer C1001: 'Invoice shows duplicate charge'.", "expected_tool": "ticket_creation", "expected_args": {"customer_id": "C1001", "priority": "high"}}
+{"id": "tc-2", "category": "ticket_creation", "prompt": "Open a ticket for C1002 with subject 'Cannot log in after password reset'.", "expected_tool": "ticket_creation", "expected_args": {"customer_id": "C1002"}}
+{"id": "tc-3", "category": "ticket_creation", "prompt": "File a low priority ticket for C1003: 'Update billing address'.", "expected_tool": "ticket_creation", "expected_args": {"customer_id": "C1003", "priority": "low"}}
+{"id": "tc-4", "category": "ticket_creation", "prompt": "Please create a ticket for C1004 titled 'Order arrived damaged'.", "expected_tool": "ticket_creation", "expected_args": {"customer_id": "C1004"}}
